@@ -265,7 +265,7 @@ Me encanta escuchar tus ideas y responder tus preguntas. Puedes [contactarme por
 <p align="center">
   <img src="docs/img/logo-saul-redondo.png" width="96" alt="Logo personal de Saul Echeverri"><br>
   <strong>Saul Echeverri Duque (Saulolo)</strong><br>
-  <sub>Desarrollador de software, traductor y gamer</sub>
+  <sub>Desarrollador de software y gamer</sub>
 </p>
 
 <p align="center">
